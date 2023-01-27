@@ -8,3 +8,4 @@ I have taken a series of steps to prepare this raw handwritten data for model us
 
 1. Manually aligned student working so it follows vertically and rewrote certain working out methods in a simple form to aid handwriting conversion model
 2. Converted this to LaTeX using [Mathpix](https://mathpix.com)
+3. Cleaned LaTeX to simple mathematical symbols programmatically
