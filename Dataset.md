@@ -6,5 +6,5 @@ I have taken a series of steps to prepare this raw handwritten data for model us
 
 <img width="1717" alt="dataframe_snip" src="https://user-images.githubusercontent.com/32597504/215168872-e3bb30b3-a758-4f18-84b0-eb836ac9fb09.png">
 
-1. Manually aligned student working vertically and rewrote certain working out methods in a simple form to aid handwriting conversion model
+1. Manually aligned student working so it follows vertically and rewrote certain working out methods in a simple form to aid handwriting conversion model
 2. 
