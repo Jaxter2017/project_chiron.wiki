@@ -6,5 +6,5 @@ I have taken a series of steps to prepare this raw handwritten data for model us
 
 ![oof](docs/oof.PNG)
 
-1. Manually vertically aligned student working and rewrote certain working out methods in a simple form to aid handwriting conversion model
+1. Manually aligned student working vertically and rewrote certain working out methods in a simple form to aid handwriting conversion model
 2. 
