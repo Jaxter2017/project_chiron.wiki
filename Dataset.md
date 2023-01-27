@@ -4,7 +4,7 @@ The raw data source compromises of 350 maths papers sat as a mock exam by a Year
 
 I have taken a series of steps to prepare this raw handwritten data for model usage. A sample of these changes are shown below for Q3 of the Higher Paper:
 
-![My Image](../docs/dataframe_snip.png)
+![My Image](./docs/dataframe_snip.png)
 
 1. Manually vertically aligned student working and rewrote certain working out methods in a simple form to aid handwriting conversion model
 2. 
