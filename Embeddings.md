@@ -1,4 +1,4 @@
-List of models evaluated from the Hugging Face repos:
+List of pre-trained transformer models evaluated from the Hugging Face repos:
 
 * AnReu/math_pretrained_bert
 * AnReu/math_albert
